@@ -1,0 +1,75 @@
+---
+title: Privacy Policy
+---
+
+# Privacy Policy — Side Caddie
+
+**Last updated: November 30, 2026**
+
+This Privacy Policy explains how **Side Caddie** (the "App") handles information. The App is provided by **Michael Elges** ("we," "us"). If you have questions, contact us at **sidecaddie.app@gmail.com**.
+
+In short: the App has **no account system and no servers of ours**. Everything you enter stays **on your device**. We do not collect, receive, store, sell, or share your personal information.
+
+## Information stored on your device
+
+The App stores the following locally on your device so your rounds and setup survive between launches. This data stays on the device and is **not transmitted to us**:
+
+- **Courses** you find, import, or create (including names, tees, yardages, and ratings).
+- **Players** in your group, including the **names and handicaps** you enter.
+- **Scores** and per-hole details you record (strokes, putts, and shot facts such as fairways, greens, bunkers, and the like).
+- **Games and settings** you select, including per-game handicap options.
+- **Your course-data API key**, if you enter one (see below).
+
+You can remove all of this at any time by deleting the App, which clears its on-device storage.
+
+> **A note on other people's information:** If you enter the names or handicaps of your playing partners, that information is stored only on your device, under your control. Please only enter other people's information with their knowledge.
+
+## Information sent to third parties
+
+### Golf course data (golfcourseapi.com)
+
+Course search and import are powered by **golfcourseapi.com**, a third-party service. These requests happen **only when you actively search for or import a course**. When they do, the App sends to golfcourseapi.com:
+
+- the **search text** you type, **or**, when you use **"Find courses near me," the name of your city/area** (see "Location" below); and
+- the **API key** you provided, used to authenticate the request.
+
+We do not operate this service and do not receive the results on any server of ours — they are returned directly to the App on your device. Your use of this service is also subject to **golfcourseapi.com's own terms and privacy policy**. You are responsible for your own API key and its use.
+
+### Location (optional)
+
+If you choose **"Find courses near me"** and grant location permission, the App uses your device location to:
+
+1. determine your approximate **city/area** (reverse-geocoded using **Apple's** location services), which is then used as the course search term above; and
+2. **sort course results by distance**, calculated **on your device**.
+
+Your **precise GPS coordinates are never sent** to golfcourseapi.com or to us. Reverse geocoding is performed through Apple and is subject to **Apple's privacy policy**. Location access is entirely optional — you can search by course name instead, and you can turn location off at any time in your device Settings.
+
+### Apple (App Store / TestFlight)
+
+If you install the App through the **App Store** or **TestFlight**, Apple processes that distribution and any beta feedback you submit under **Apple's privacy policy**. We receive only the standard, aggregated information Apple provides to developers; we do not receive your identity from Apple.
+
+## What we do **not** do
+
+- We do **not** run analytics, advertising, or tracking SDKs.
+- We do **not** build profiles, and we do **not** sell or rent any data.
+- We have **no server** that stores your rounds, scores, players, or location.
+
+## Data retention and deletion
+
+Because your data lives only on your device, **you control retention and deletion**. To delete everything the App has stored, delete the App from your device. Uninstalling removes its on-device files and settings.
+
+## Children
+
+The App is not directed to children under 13 (or the equivalent minimum age in your region), and we do not knowingly collect information from children.
+
+## Changes to this policy
+
+We may update this Privacy Policy as the App evolves. Material changes will be reflected by updating the "Last updated" date above and posting the revised policy at the same location.
+
+## Contact
+
+Questions about this Privacy Policy? Contact **sidecaddie.app@gmail.com**.
+
+---
+
+*This document is a general template tailored to how Side Caddie works and is not legal advice. Consider having it reviewed by a qualified professional before publishing, especially before a public App Store release.*
