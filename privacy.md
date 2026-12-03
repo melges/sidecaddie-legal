@@ -6,7 +6,7 @@ title: Privacy Policy
 
 **Last updated: December 3, 2026**
 
-This Privacy Policy explains how **Side Caddie** (the "App") handles information. The App is provided by **Michael Elges** ("we," "us"). If you have questions, contact us at **sidecaddie.app@gmail.com**.
+This Privacy Policy explains how **Side Caddie** (the "App") handles information. The App is provided by **Michael Elges** ("we," "us"). If you have questions, contact us at **support@sidecaddie.com**.
 
 In short: the App has **no account system**. Your rounds, players, and scores stay **on your device**. The only thing that leaves your device is a **course search or course lookup**, which passes through a small server of ours that does not store who you are (see below). We do not sell or share your personal information.
 
@@ -67,7 +67,7 @@ We may update this Privacy Policy as the App evolves. Material changes will be r
 
 ## Contact
 
-Questions about this Privacy Policy? Contact **sidecaddie.app@gmail.com**.
+Questions about this Privacy Policy? Contact **support@sidecaddie.com**.
 
 ---
 

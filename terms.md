@@ -68,7 +68,7 @@ This Agreement is governed by the laws of **the State of Colorado, USA**, withou
 
 ## 12. Contact
 
-Questions about this Agreement? Contact **sidecaddie.app@gmail.com**.
+Questions about this Agreement? Contact **support@sidecaddie.com**.
 
 ---
 
