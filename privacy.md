@@ -4,11 +4,11 @@ title: Privacy Policy
 
 # Privacy Policy — Side Caddie
 
-**Last updated: November 30, 2026**
+**Last updated: December 3, 2026**
 
 This Privacy Policy explains how **Side Caddie** (the "App") handles information. The App is provided by **Michael Elges** ("we," "us"). If you have questions, contact us at **sidecaddie.app@gmail.com**.
 
-In short: the App has **no account system and no servers of ours**. Everything you enter stays **on your device**. We do not collect, receive, store, sell, or share your personal information.
+In short: the App has **no account system**. Your rounds, players, and scores stay **on your device**. The only thing that leaves your device is a **course search or course lookup**, which passes through a small server of ours that does not store who you are (see below). We do not sell or share your personal information.
 
 ## Information stored on your device
 
@@ -18,7 +18,6 @@ The App stores the following locally on your device so your rounds and setup sur
 - **Players** in your group, including the **names and handicaps** you enter.
 - **Scores** and per-hole details you record (strokes, putts, and shot facts such as fairways, greens, bunkers, and the like).
 - **Games and settings** you select, including per-game handicap options.
-- **Your course-data API key**, if you enter one (see below).
 
 You can remove all of this at any time by deleting the App, which clears its on-device storage.
 
@@ -26,14 +25,14 @@ You can remove all of this at any time by deleting the App, which clears its on-
 
 ## Information sent to third parties
 
-### Golf course data (golfcourseapi.com)
+### Golf course data (api.sidecaddie.com and golfcourseapi.com)
 
-Course search and import are powered by **golfcourseapi.com**, a third-party service. These requests happen **only when you actively search for or import a course**. When they do, the App sends to golfcourseapi.com:
+Course search and import are powered by **golfcourseapi.com**, a third-party service. The App reaches it through **our own server at api.sidecaddie.com**, which is hosted on **Cloudflare**. These requests happen **only when you actively search for or import a course**. When they do:
 
-- the **search text** you type, **or**, when you use **"Find courses near me," the name of your city/area** (see "Location" below); and
-- the **API key** you provided, used to authenticate the request.
+- the App sends our server the **search text** you type, **or**, when you use **"Find courses near me," the name of your city/area** (see "Location" below), or the **ID of the course** you chose to import;
+- our server forwards that request to golfcourseapi.com using **our** API key, and returns the course information to the App.
 
-We do not operate this service and do not receive the results on any server of ours — they are returned directly to the App on your device. Your use of this service is also subject to **golfcourseapi.com's own terms and privacy policy**. You are responsible for your own API key and its use.
+Our server does **not** store your searches with your identity, and it receives **no account, name, player, score, or precise location information**. Like any web server, it necessarily sees your device's **IP address** to respond. We use the IP address only, briefly, to limit excessive requests, and Cloudflare may keep standard short-term operational logs under **Cloudflare's privacy policy**. Course results are cached on our server so the same course is not fetched repeatedly; that cache contains only public course data. golfcourseapi.com receives the search text or course ID from our server, not from your device, and does not receive your IP address.
 
 ### Location (optional)
 
@@ -42,7 +41,7 @@ If you choose **"Find courses near me"** and grant location permission, the App 
 1. determine your approximate **city/area** (reverse-geocoded using **Apple's** location services), which is then used as the course search term above; and
 2. **sort course results by distance**, calculated **on your device**.
 
-Your **precise GPS coordinates are never sent** to golfcourseapi.com or to us. Reverse geocoding is performed through Apple and is subject to **Apple's privacy policy**. Location access is entirely optional — you can search by course name instead, and you can turn location off at any time in your device Settings.
+Your **precise GPS coordinates are never sent** to our server, to golfcourseapi.com, or to anyone else. Reverse geocoding is performed through Apple and is subject to **Apple's privacy policy**. Location access is entirely optional — you can search by course name instead, and you can turn location off at any time in your device Settings.
 
 ### Apple (App Store / TestFlight)
 
@@ -52,7 +51,7 @@ If you install the App through the **App Store** or **TestFlight**, Apple proces
 
 - We do **not** run analytics, advertising, or tracking SDKs.
 - We do **not** build profiles, and we do **not** sell or rent any data.
-- We have **no server** that stores your rounds, scores, players, or location.
+- We have **no server** that stores your rounds, scores, players, or location. Our only server forwards course searches and lookups, as described above.
 
 ## Data retention and deletion
 
