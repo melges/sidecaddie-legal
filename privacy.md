@@ -29,19 +29,19 @@ You can remove all of this at any time by deleting the App, which clears its on-
 
 Course search and import are powered by **golfcourseapi.com**, a third-party service. The App reaches it through **our own server at api.sidecaddie.com**, which is hosted on **Cloudflare**. These requests happen **only when you actively search for or import a course**. When they do:
 
-- the App sends our server the **search text** you type, **or**, when you use **"Find courses near me," the name of your city/area** (see "Location" below), or the **ID of the course** you chose to import;
+- the App sends our server the **search text** you type, **or**, when you use **"Find courses near me," your approximate location, rounded to about 1 km (roughly half a mile)** (see "Location" below), or the **ID of the course** you chose to import;
 - our server forwards that request to golfcourseapi.com using **our** API key, and returns the course information to the App.
 
-Our server does **not** store your searches with your identity, and it receives **no account, name, player, score, or precise location information**. Like any web server, it necessarily sees your device's **IP address** to respond. We use the IP address only, briefly, to limit excessive requests, and Cloudflare may keep standard short-term operational logs under **Cloudflare's privacy policy**. Course results are cached on our server so the same course is not fetched repeatedly; that cache contains only public course data. golfcourseapi.com receives the search text or course ID from our server, not from your device, and does not receive your IP address.
+Our server does **not** store your searches with your identity, and it receives **no account, name, player, score, or precise location information**. Like any web server, it necessarily sees your device's **IP address** to respond. We use the IP address only, briefly, to limit excessive requests, and Cloudflare may keep standard short-term operational logs under **Cloudflare's privacy policy**. Course results are cached on our server so the same course is not fetched repeatedly; that cache contains only public course data. golfcourseapi.com receives the search text, rounded location, or course ID from our server, not from your device, and does not receive your IP address.
 
 ### Location (optional)
 
 If you choose **"Find courses near me"** and grant location permission, the App uses your device location to:
 
-1. determine your approximate **city/area** (reverse-geocoded using **Apple's** location services), which is then used as the course search term above; and
-2. **sort course results by distance**, calculated **on your device**.
+1. find golf courses **within a few miles** of you. For this, the App sends our server your location **rounded to about 1 km (roughly half a mile)**, never your precise coordinates; our server passes that rounded location to golfcourseapi.com to look up nearby courses; and
+2. **sort course results by distance**, calculated **on your device** using your precise location, which never leaves your device.
 
-Your **precise GPS coordinates are never sent** to our server, to golfcourseapi.com, or to anyone else. Reverse geocoding is performed through Apple and is subject to **Apple's privacy policy**. Location access is entirely optional — you can search by course name instead, and you can turn location off at any time in your device Settings.
+Location is used only at the moment you tap "Find courses near me"; the App does not track your location in the background, and neither we nor golfcourseapi.com store it with your identity. Location access is entirely optional — you can search by course name instead, and you can turn location off at any time in your device Settings.
 
 ### Apple (App Store / TestFlight)
 
