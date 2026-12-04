@@ -4,7 +4,7 @@ title: End User License Agreement
 
 # End User License Agreement — Side Caddie
 
-**Last updated: November 30, 2026**
+**Last updated: December 3, 2026**
 
 This End User License Agreement ("Agreement") is a legal agreement between you ("you") and **Michael Elges** ("Licensor," "we," "us") for the **Side Caddie** application and any updates, together with any accompanying documentation (the "App"). By downloading, installing, or using the App, you agree to be bound by this Agreement. If you do not agree, do not download, install, or use the App.
 
@@ -30,9 +30,9 @@ The App is **licensed, not sold**, to you. Licensor and its licensors retain all
 
 The App stores the data you enter (such as courses, players, handicaps, and scores) **locally on your device**. You are responsible for that data, including any information about other people that you choose to enter, and for having any necessary permission to enter it. See the **Privacy Policy** for details on how information is handled.
 
-## 5. Third-party services and API keys
+## 5. Third-party services
 
-The App can retrieve golf course information from **third-party services (including golfcourseapi.com)**. Your use of those services is governed by **their own terms and privacy policies**, and Licensor is not responsible for them. If you supply an **API key** to use such a service, you are solely responsible for obtaining it lawfully, for keeping it secure, and for all activity and charges associated with it.
+The App retrieves golf course information from **golfcourseapi.com**, a third-party service, through a server operated by Licensor (api.sidecaddie.com). Course data is provided by that service **as is**; Licensor does not guarantee that it is complete, accurate, or always available, and may change or discontinue course lookup at any time. Third-party services are governed by **their own terms and privacy policies**, and Licensor is not responsible for them. You agree not to use the App to make excessive or automated requests to these services.
 
 ## 6. Pre-release / beta software
 
