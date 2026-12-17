@@ -1,3 +1,4 @@
 title: Side Caddie
 description: Golf side games, scored for you.
 theme: jekyll-theme-cayman
+include: [".well-known"]

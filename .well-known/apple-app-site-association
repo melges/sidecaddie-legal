@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["GHG237TY5T.GWF.Golf-With-Friends"],
+        "components": [
+          { "/": "/invite" },
+          { "/": "/card" },
+          { "/": "/results" }
+        ]
+      }
+    ]
+  }
+}
