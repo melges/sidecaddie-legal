@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Game rules for Side Caddie</title>
+  <meta name="description" content="How to play all 25 golf side games in Side Caddie, from Nassau and Skins to Wolf, Dots and Fives: the rules, the scoring and what to tap.">
+  <meta property="og:title" content="Game rules for Side Caddie">
+  <meta property="og:description" content="How to play all 25 golf side games in Side Caddie, from Nassau and Skins to Wolf, Dots and Fives: the rules, the scoring and what to tap.">
+  <meta property="og:image" content="https://sidecaddie.com/icon.png">
+  <meta property="og:url" content="https://sidecaddie.com/games">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <style>
+    :root {
+      --sky-top: #cfe6f2; --sky-bottom: #f3ede0;
+      --grass-deep: #2b7a3e;   /* behind white text, and for links: dark enough to read */
+      --ink: #1f2d24; --muted: #56665b; --line: #e6e2d6;
+      --orange: #ec6b3e; --yellow: #f6be50; --card: #ffffff; --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; scroll-padding-top: 20px; }
+    body {
+      margin: 0; color: var(--ink); background: #fbfaf6; line-height: 1.55;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    a { color: var(--grass-deep); }
+    a:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+    .hero {
+      background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-bottom) 100%);
+      padding: 20px 0 44px;
+    }
+    .top { display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: center; margin-bottom: 36px; }
+    .top a { font-weight: 600; text-decoration: none; }
+    .top a:hover { text-decoration: underline; }
+    .top .home { display: flex; align-items: center; gap: 10px; color: var(--ink); margin-right: auto; }
+    .top img { width: 36px; height: 36px; border-radius: 9px; }
+    h1 { font-size: clamp(2rem, 5vw, 2.9rem); line-height: 1.12; letter-spacing: -0.02em; margin: 0 0 12px; text-wrap: balance; }
+    .hero p { font-size: 1.12rem; color: #46554b; max-width: 640px; margin: 0; }
+    h2 { font-size: clamp(1.5rem, 3.4vw, 2rem); letter-spacing: -0.01em; line-height: 1.2; margin: 0 0 8px; text-wrap: balance; }
+    footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: .92rem; }
+    footer .wrap { display: flex; flex-wrap: wrap; gap: 12px 28px; justify-content: space-between; }
+    footer nav a { margin-right: 18px; }
+    .index { margin: 0; }
+    .index div { display: grid; grid-template-columns: 170px 1fr; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); }
+    .index dt { font-weight: 700; padding-top: 6px; }
+    .index dd { margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+    .index a { padding: 6px 13px; border-radius: 999px; background: #e6f0f2; font-weight: 500; text-decoration: none; }
+    .index a:hover { text-decoration: underline; }
+    section { padding: 48px 0; }
+    section + section { border-top: 1px solid var(--line); }
+    .lead { max-width: 640px; margin: 0 0 24px; color: var(--muted); }
+    .shared { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px 40px; }
+    .shared h3 { margin: 0 0 4px; }
+    .shared p { margin: 0; }
+    .game { padding: 30px 0; border-top: 1px solid var(--line); max-width: 720px; }
+    .game:first-of-type { border-top: 0; }
+    .game.pictured { max-width: none; display: grid; grid-template-columns: minmax(0, 720px) 230px; column-gap: 48px; justify-content: space-between; }
+    .game.pictured img {
+      grid-column: 2; grid-row: 1; width: 230px; height: auto; align-self: start;
+      border-radius: 22px; border: 1px solid #d9d6cb; box-shadow: 0 8px 24px rgba(31, 45, 36, .12);
+    }
+    .game h3 { font-size: 1.35rem; margin: 0; }
+    .game .who { margin: 0 0 12px; color: var(--muted); font-size: .95rem; }
+    .game p { margin: 0 0 10px; }
+    .game ul { margin: 0 0 10px; padding-left: 22px; }
+    .game .example { background: #e6f0f2; border-radius: 14px; padding: 12px 16px; }
+    .game .differs { background: #fdf3dc; border-radius: 14px; padding: 12px 16px; }
+    .flag { color: #9a5b00; font-weight: 600; }
+    .back { font-size: .95rem; }
+    @media (max-width: 860px) {
+      .game.pictured { display: block; }
+      .game.pictured img { margin: 16px 0 4px; }
+    }
+    @media (max-width: 640px) {
+      .shared, .index div { grid-template-columns: 1fr; }
+      .index div { gap: 6px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="wrap">
+      <nav class="top" aria-label="Site">
+        <a class="home" href="/"><img src="/icon.png" alt="">Side Caddie</a>
+        <a href="/how-it-works">How it works</a>
+      </nav>
+      <h1>Game rules</h1>
+      <p>How to play every game in Side Caddie, and exactly how the app scores it. If your group plays a game differently, check here first.</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="list">
+      <div class="wrap">
+        <h2>Find a game</h2>
+        <p class="lead">Games marked <span class="flag">⚑</span> can be played across a whole event.</p>
+        <dl class="index">
+          <div><dt>Individual</dt><dd><a href="#stableford">Stableford <span class="flag" aria-hidden="true">⚑</span></a><a href="#strokePlay">Stroke Play <span class="flag" aria-hidden="true">⚑</span></a><a href="#skins">Skins <span class="flag" aria-hidden="true">⚑</span></a><a href="#nassau">Nassau</a></dd></div>
+          <div><dt>Team</dt><dd><a href="#fourBallNassau">Four-Ball Nassau</a><a href="#vegas">Vegas</a><a href="#sixes">Sixes</a><a href="#fives">Fives</a><a href="#chapman">Chapman</a></dd></div>
+          <div><dt>Made for three</dt><dd><a href="#splitSixes">Split Sixes</a><a href="#captain">Captain</a><a href="#theDude">The Dude</a><a href="#wolf">Wolf</a></dd></div>
+          <div><dt>Hold and capture</dt><dd><a href="#rabbit">Rabbit</a><a href="#chairman">Chairman</a><a href="#snake">Snake</a><a href="#camel">Camel</a></dd></div>
+          <div><dt>Add to any round</dt><dd><a href="#dots">Dots</a><a href="#bingoBangoBongo">Bingo Bango Bongo</a><a href="#onePuttPoker">One-Putt Poker <span class="flag" aria-hidden="true">⚑</span></a><a href="#lagging">Lagging</a><a href="#sameBall">Same Ball</a><a href="#portugueseCaddy">Portuguese Caddy</a></dd></div>
+          <div><dt>Events only</dt><dd><a href="#teamBestBall">Team Best Ball <span class="flag" aria-hidden="true">⚑</span></a><a href="#bestBallWheeled">Best Ball Wheeled <span class="flag" aria-hidden="true">⚑</span></a></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="basics">
+      <div class="wrap">
+        <h2>The basics</h2>
+        <p class="lead">These work the same way in every game that uses them.</p>
+        <div class="shared">
+          <div id="net"><h3>Net and gross</h3><p>Gross is the score you made. Net takes off your handicap strokes, which go to the holes the course rates hardest. You can switch a net game to gross, and change how much of each handicap counts, in its settings.</p></div>
+          <div id="off-low"><h3>Off the low player</h3><p>The golfer with the lowest handicap gets no strokes, and everyone else gets the difference. If Alice is a 6 and Bob is a 10, Bob gets 4 strokes and Alice gets none.</p></div>
+          <div id="presses"><h3>Presses</h3><p>A press is a new bet for whoever is behind. It starts even on the hole where you call it, runs to the end of that match, and is worth the same as the match. The first bet keeps going. You can turn on automatic presses, which start on the next hole when a side falls 2 down in the match or in a press. No press can start on 18.</p></div>
+          <div id="stakes"><h3>Stakes</h3><p>Set stakes before the first score, because they lock after that. Games with no stake keep points, and you decide what they’re worth. Side Caddie does the math but doesn’t handle money. In an event, winners are paid from the shared pot instead.</p></div>
+          <div id="order"><h3>Hole order</h3><p>Games always follow the card from hole 1 to 18, even if you tee off on 10. That matters in games where something carries over or changes hands, such as Skins, Rabbit and Snake.</p></div>
+          <div id="nine"><h3>Nine-hole courses</h3><p>Some games are built for 18. On nine holes, both Nassau games pay the same result twice, as the front and the overall. Sixes ends with a three-hole match, and Fives never reaches its last three holes.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>Individual</h2>
+        <article class="game" id="stableford">
+          <div>
+            <h3>Stableford</h3>
+            <p class="who">1 to 5 players · <span class="flag">⚑ Can be an event game</span></p>
+            <p><b>How it works:</b> You earn points on each hole for your score against par. The most points wins, and one bad hole can’t ruin your round.</p>
+            <p><b>Scoring:</b> Double bogey or worse 0, bogey 1, par 2, birdie 3, eagle 4 and albatross 5.</p>
+            <p><b>In the app:</b> Net to start with, using 95% of each handicap. Switch it to gross in the game’s settings.</p>
+          </div>
+        </article>
+        <article class="game" id="strokePlay">
+          <div>
+            <h3>Stroke Play</h3>
+            <p class="who">1 to 5 players · <span class="flag">⚑ Can be an event game</span></p>
+            <p><b>How it works:</b> Count every stroke. The lowest total wins.</p>
+            <p><b>Scoring:</b> Your total needs a score on every hole. Until someone finishes, the standings compare scores against par so far.</p>
+            <p><b>In the app:</b> Net to start with, using 95% of each handicap. Switch it to gross in the game’s settings.</p>
+          </div>
+        </article>
+        <article class="game" id="skins">
+          <div>
+            <h3>Skins</h3>
+            <p class="who">2 to 5 players · <span class="flag">⚑ Can be an event game</span></p>
+            <p><b>How it works:</b> Each hole is worth one skin. Have the lowest score on the hole, on your own, and you win it. If the best score is tied, nobody wins the skin and it carries over to the next hole.</p>
+            <p><b>Scoring:</b> Your winnings are your skins times the stake. Any skins still carried after the last hole go to nobody. The app shows what everyone won, and who pays for it is up to your group.</p>
+            <p class="example"><b>Example:</b> Skins are $1. Alice wins hole 1. Holes 2 and 3 are tied. Bob wins hole 4, so he gets three skins. Alice has $1 and Bob has $3.</p>
+            <p><b>In the app:</b> Net to start with, <a href="#off-low">off the low player</a>. Turn on <b>Gross beats net</b> to make a score that used a handicap stroke lose to the same score without one, so a natural 3 beats a net 3. In an event, strokes come off the lowest handicap in the whole field, and carryovers can be turned off.</p>
+          </div>
+        </article>
+        <article class="game pictured" id="nassau">
+          <div>
+            <h3>Nassau</h3>
+            <p class="who">2 players</p>
+            <p><b>How it works:</b> Three bets in one, hole by hole: the front nine, the back nine and all 18. Win more holes than the other player and you win that bet.</p>
+            <p><b>Scoring:</b> Each bet pays its stake. A tied bet pays nothing. The overall bet can be worth more than the nines, such as $5-5-10.</p>
+            <p class="example"><b>Example:</b> At $5, Alice wins the front, Bob wins the back, and Alice wins the overall. Alice is up $5.</p>
+            <p><b>In the app:</b> Whoever is behind on a nine can <a href="#presses">press</a>. Net to start with, <a href="#off-low">off the low player</a>.</p>
+          </div>
+          <img src="/images/press.webp" width="600" height="1305" loading="lazy" alt="Hole 3 of a Nassau with a button that says Bob presses from this hole">
+        </article>
+        <p class="back"><a href="#list">Back to the list</a></p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>Team</h2>
+        <article class="game" id="fourBallNassau">
+          <div>
+            <h3>Four-Ball Nassau</h3>
+            <p class="who">4 players, two teams</p>
+            <p><b>How it works:</b> A <a href="#nassau">Nassau</a> for two teams of two. On each hole, a team uses the better of its two scores.</p>
+            <p><b>Scoring:</b> The same three bets as Nassau. Each player on the winning team collects the stake, and each player on the other team pays it.</p>
+            <p><b>In the app:</b> Pick the teams in the game’s settings. The team that’s behind can <a href="#presses">press</a>. Net to start with, using 90% of each handicap, <a href="#off-low">off the low player</a>.</p>
+          </div>
+        </article>
+        <article class="game" id="vegas">
+          <div>
+            <h3>Vegas</h3>
+            <p class="who">4 players, two teams</p>
+            <p><b>How it works:</b> Each team turns its two scores into one number, lower score first. A 4 and a 5 make 45. The lower number wins the hole.</p>
+            <p><b>Scoring:</b> The difference between the numbers is the points won. Each player on the winning team collects that many points times the stake, and each player on the other team pays it.</p>
+            <p class="example"><b>Example:</b> One team makes 4 and 5, which is 45. The other makes 5 and 6, which is 56. That’s 11 points, so at $1 a point each winner collects $11.</p>
+            <p>A score of 10 or more goes on the end as it is: a 6 and an 11 make 611. Keep the stake small.</p>
+            <p><b>In the app:</b> Pick the teams in the game’s settings. Vegas is always gross, and a hole counts once all four scores are in.</p>
+          </div>
+        </article>
+        <article class="game" id="sixes">
+          <div>
+            <h3>Sixes</h3>
+            <p class="who">4 players</p>
+            <p><b>How it works:</b> Partners change every six holes, so you play one match with each of the others. On each hole, a pair uses the better of its two scores.</p>
+            <p><b>Scoring:</b> Each six holes is one bet. The pair that wins more of those holes collects the stake, each from one of the other pair. A tied six pays nothing.</p>
+            <p><b>In the app:</b> Choose who plays together before you start or on the Setup tab. The pair that’s behind can <a href="#presses">press</a>, to the end of that six. The app shows who pays whom. Net to start with, using 90% of each handicap, <a href="#off-low">off the low player</a>.</p>
+          </div>
+        </article>
+        <article class="game pictured" id="fives">
+          <div>
+            <h3>Fives</h3>
+            <p class="who">4 players</p>
+            <p><b>How it works:</b> Like <a href="#sixes">Sixes</a>, but partners change every five holes for the first 15. Then 16, 17 and 18 are each a separate bet. Before each one, whoever is down the most money picks a partner and sets the bet.</p>
+            <p><b>Scoring:</b> Each five holes is one bet, won by the pair that wins more of them. On the last three holes, each player on the winning pair collects that hole’s bet and each of the others pays it.</p>
+            <p>If players are tied for down the most, the one with the worst score on the hole just played picks. If they’re still tied, the app looks back a hole at a time.</p>
+            <p><b>In the app:</b> Choose the partners for the first 15 holes before you start or on the Setup tab. On 16, 17 and 18 the app names who picks. Choose the partner and the bet there. Without a partner, the hole doesn’t count. You can <a href="#presses">press</a> during the first 15 holes. Net to start with, using 90% of each handicap, <a href="#off-low">off the low player</a>.</p>
+          </div>
+          <img src="/images/fives.webp" width="600" height="1305" loading="lazy" alt="Hole 16 of Fives, where Carol picks a partner and sets the bet">
+        </article>
+        <article class="game" id="chapman">
+          <div>
+            <h3>Chapman</h3>
+            <p class="who">4 players, two teams</p>
+            <p><b>How it works:</b> A match between two teams of two, hole by hole over 18. On each hole, a team uses the better of its two scores.</p>
+            <p><b>Scoring:</b> Each hole you win puts your team one up. Points are how many more holes your team has won than the other, plus the same for any presses.</p>
+            <p class="differs"><b>Different from the usual game:</b> in a true Chapman (or Pinehurst), partners swap balls after the tee shots and then play one ball between them. Side Caddie scores each golfer’s own ball, so everyone plays their own.</p>
+            <p><b>In the app:</b> Pick the teams in the game’s settings. The team that’s behind can <a href="#presses">press</a>. All four scores are needed for a hole to count. Net to start with, using 90% of each handicap, <a href="#off-low">off the low player</a>.</p>
+          </div>
+        </article>
+        <p class="back"><a href="#list">Back to the list</a></p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>Made for three</h2>
+        <article class="game" id="splitSixes">
+          <div>
+            <h3>Split Sixes</h3>
+            <p class="who">3 players</p>
+            <p><b>How it works:</b> Also called Baseball. Nine points are shared out on every hole.</p>
+            <p><b>Scoring:</b> Best score 5, middle 3, worst 1. Ties share the points for their places:</p>
+            <ul>
+              <li>Two tie for best: 4, 4 and 1.</li>
+              <li>Two tie for worst: 5, 2 and 2.</li>
+              <li>All three tie: 3 each.</li>
+            </ul>
+            <p><b>In the app:</b> A hole counts once all three scores are in. Net to start with, <a href="#off-low">off the low player</a>.</p>
+          </div>
+        </article>
+        <article class="game" id="captain">
+          <div>
+            <h3>Captain</h3>
+            <p class="who">3 players</p>
+            <p><b>How it works:</b> The captain changes every hole. The captain picks a partner to play against the third golfer, or plays alone against both. Each side uses its best score.</p>
+            <p><b>Scoring:</b> With a partner, each player on the winning side gets 1 point. A captain who wins alone gets 2. If the captain’s side loses, each opponent gets 1. Ties score nothing.</p>
+            <p><b>In the app:</b> Choose the partner on each hole. If you don’t, the captain plays alone. Net to start with, <a href="#off-low">off the low player</a>.</p>
+          </div>
+        </article>
+        <article class="game" id="theDude">
+          <div>
+            <h3>The Dude</h3>
+            <p class="who">3 players</p>
+            <p><b>How it works:</b> One golfer, the Dude, plays against the other two. The Dude changes every hole. The pair uses the better of its two scores.</p>
+            <p><b>Scoring:</b> If the Dude wins the hole, that’s 2 points. If the pair wins, each of them gets 1. Ties score nothing.</p>
+            <p class="differs"><b>Different from the usual game:</b> often, the Dude plays two balls. Here, the Dude plays one.</p>
+            <p><b>In the app:</b> There’s nothing to pick: the Dude rotates in the order players are listed. Net to start with, <a href="#off-low">off the low player</a>.</p>
+          </div>
+        </article>
+        <article class="game pictured" id="wolf">
+          <div>
+            <h3>Wolf</h3>
+            <p class="who">3 to 5 players</p>
+            <p><b>How it works:</b> The wolf changes every hole. After the tee shots, the wolf picks a partner to take on everyone else, or plays alone. Each side uses its best score.</p>
+            <p><b>Scoring:</b> With a partner, each player on the winning side gets 1 point. A lone wolf who wins gets 3. If the wolf’s side loses, everyone on the other side gets 1. Ties score nothing.</p>
+            <p><b>In the app:</b> Choose the partner on each hole. If you don’t, the wolf plays alone. The wolf rotates in the order players are listed. Net to start with, <a href="#off-low">off the low player</a>.</p>
+          </div>
+          <img src="/images/wolf.webp" width="600" height="1305" loading="lazy" alt="Hole 1 with Alice as the wolf and Carol as her partner">
+        </article>
+        <p class="back"><a href="#list">Back to the list</a></p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>Hold and capture</h2>
+        <article class="game" id="rabbit">
+          <div>
+            <h3>Rabbit</h3>
+            <p class="who">2 to 5 players</p>
+            <p><b>How it works:</b> Win a hole on your own and you catch the rabbit. Win another and you keep it. If someone else wins a hole on their own, they take it. If the best score is tied, the rabbit runs loose until the next outright win.</p>
+            <p><b>Scoring:</b> Whoever holds the rabbit after the last hole wins. If it’s loose, nobody does.</p>
+            <p class="differs"><b>Different from the usual game:</b> in some groups, beating the holder only sets the rabbit loose, and it takes another win to catch it. Here, it changes hands right away.</p>
+            <p><b>In the app:</b> Net to start with, <a href="#off-low">off the low player</a>.</p>
+          </div>
+        </article>
+        <article class="game" id="chairman">
+          <div>
+            <h3>Chairman</h3>
+            <p class="who">2 to 5 players</p>
+            <p><b>How it works:</b> Win a hole on your own and you take the chair. Then score a point for each hole you win on your own while you’re in it.</p>
+            <p><b>Scoring:</b> Taking the chair scores nothing. If someone else wins a hole, they take the chair. If the best score is tied, the chair is empty again.</p>
+            <p class="example"><b>Example:</b> Alice wins holes 1, 2 and 3. She takes the chair on 1 and scores on 2 and 3, for 2 points.</p>
+            <p><b>In the app:</b> Net to start with, <a href="#off-low">off the low player</a>.</p>
+          </div>
+        </article>
+        <article class="game" id="snake">
+          <div>
+            <h3>Snake</h3>
+            <p class="who">2 to 5 players</p>
+            <p><b>How it works:</b> Three-putt and you hold the snake, until someone else three-putts.</p>
+            <p><b>Scoring:</b> Whoever holds it after the last hole pays the stake. How you share that out is up to your group.</p>
+            <p>If two golfers three-putt on the same hole, the app gives the snake to the one listed later, whoever putted out last.</p>
+            <p><b>In the app:</b> Enter each golfer’s putts on every hole.</p>
+          </div>
+        </article>
+        <article class="game" id="camel">
+          <div>
+            <h3>Camel</h3>
+            <p class="who">2 to 5 players</p>
+            <p><b>How it works:</b> Go in a bunker and you hold the camel, until someone else goes in one.</p>
+            <p><b>Scoring:</b> Whoever holds it after the last hole pays the stake. How you share that out is up to your group.</p>
+            <p>If two golfers are in bunkers on the same hole, the one with the higher score takes it. If they tie, it goes to the one listed first.</p>
+            <p><b>In the app:</b> Tap <b>In a bunker</b> for anyone who was in one.</p>
+          </div>
+        </article>
+        <p class="back"><a href="#list">Back to the list</a></p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>Add to any round</h2>
+        <article class="game pictured" id="dots">
+          <div>
+            <h3>Dots</h3>
+            <p class="who">2 to 5 players</p>
+            <p><b>How it works:</b> Earn dots for good shots and lucky escapes. Your group decides what counts, and what each is worth, before the first score.</p>
+            <p><b>What can earn a dot:</b></p>
+            <ul>
+              <li><b>Birdie, eagle, ace:</b> only the best one counts on a hole.</li>
+              <li><b>Sandy:</b> par or better after being in a bunker.</li>
+              <li><b>Barkie:</b> par or better after hitting a tree.</li>
+              <li><b>Arnie:</b> par or better on a par 4 or 5 without hitting the fairway. Tap <b>Missed fairway</b>, or it won’t count.</li>
+              <li><b>Fishie:</b> par or better after going in the water.</li>
+              <li><b>Greenie:</b> on a par 3, first on the green or closest to the pin. If that’s two golfers, each gets a dot. You don’t need to make par.</li>
+              <li><b>Polly:</b> holing out from off the green.</li>
+              <li><b>One-putt:</b> just one putt on the green.</li>
+              <li><b>Hogan:</b> on a par 4 or 5, hitting the fairway and the green in regulation, and making par or better.</li>
+            </ul>
+            <p><b>Penalties</b> take dots away for a three-putt, a double bogey or worse, or going in the water. They’re off unless you turn them on. A fishie cancels the water penalty.</p>
+            <p><b>Scoring:</b> You settle up with each other golfer. The one with fewer dots pays the difference times the stake.</p>
+            <p class="example"><b>Example:</b> At $1 a dot, Alice has 4, Bob 2, and Carol and Dave 1 each. Alice is up $8, Bob is even, and Carol and Dave each owe $4.</p>
+            <p><b>In the app:</b> Birdies, sandies, barkies, arnies, greenies and pollies are on to start with, at 1 dot each. Change that in the game’s settings, or tap <b>New dot</b> to make your own. On each hole, tap what happened for each golfer. Dots is always gross, and the app shows who pays whom.</p>
+          </div>
+          <img src="/images/dots.webp" width="600" height="1305" loading="lazy" alt="Hole 4 with First on green marked for Alice">
+        </article>
+        <article class="game" id="bingoBangoBongo">
+          <div>
+            <h3>Bingo Bango Bongo</h3>
+            <p class="who">2 to 5 players</p>
+            <p><b>How it works:</b> Three points on every hole:</p>
+            <ul>
+              <li><b>Bingo:</b> first on the green.</li>
+              <li><b>Bango:</b> closest to the pin once everyone is on the green.</li>
+              <li><b>Bongo:</b> first in the hole.</li>
+            </ul>
+            <p><b>Scoring:</b> You settle up with each other golfer. The one with fewer points pays the difference times the stake. The stake starts at $1. To play just for points, ignore the dollar amounts.</p>
+            <p class="example"><b>Example:</b> At $1 a point, Alice has 5, Bob 3 and Carol 1. Alice is up $6, Bob is even and Carol is down $6.</p>
+            <p><b>In the app:</b> On each hole, tap who got each one. Handicaps aren’t used.</p>
+          </div>
+        </article>
+        <article class="game" id="onePuttPoker">
+          <div>
+            <h3>One-Putt Poker</h3>
+            <p class="who">2 to 5 players · <span class="flag">⚑ Can be an event game</span></p>
+            <p><b>How it works:</b> Collect a card each time you one-putt. The most cards wins.</p>
+            <p><b>Scoring:</b> Everyone puts the stake into a pot, and the most one-putts takes it all. A tie splits it. The stake starts at $1. To play just for points, ignore the dollar amounts.</p>
+            <p class="example"><b>Example:</b> Four players put in $5 each. Alice has the most one-putts, so she takes the $20 and is up $15.</p>
+            <p class="differs"><b>Different from the usual game:</b> in many groups, the cards are real ones and the best poker hand wins. Side Caddie counts the cards, so for poker hands, bring a deck.</p>
+            <p><b>In the app:</b> Enter each golfer’s putts on every hole.</p>
+          </div>
+        </article>
+        <article class="game" id="lagging">
+          <div>
+            <h3>Lagging</h3>
+            <p class="who">2 to 5 players</p>
+            <p><b>How it works:</b> Win a point, called a lag, for having the fewest putts on a hole. If the fewest is tied, nobody gets it.</p>
+            <p><b>Scoring:</b> You settle up with each other golfer. The one with fewer lags pays the difference times the stake. The stake starts at $1. To play just for points, ignore the dollar amounts.</p>
+            <p><b>In the app:</b> Enter each golfer’s putts on every hole. For a chip-in, tap + and then − to record 0.</p>
+          </div>
+        </article>
+        <article class="game" id="sameBall">
+          <div>
+            <h3>Same Ball</h3>
+            <p class="who">2 to 5 players</p>
+            <p><b>How it works:</b> Finish the round with the ball you started with.</p>
+            <p><b>Scoring:</b> Everyone who kept their ball collects the stake from each player who didn’t. The stake starts at $1. To play just for points, ignore the dollar amounts.</p>
+            <p class="example"><b>Example:</b> Four players at $5. Alice and Bob kept their balls. Each collects $5 from Carol and $5 from Dave, so they’re up $10 each.</p>
+            <p><b>In the app:</b> At the end, mark who kept their ball from the <b>Leaders</b> tab.</p>
+          </div>
+        </article>
+        <article class="game" id="portugueseCaddy">
+          <div>
+            <h3>Portuguese Caddy</h3>
+            <p class="who">1 to 5 players</p>
+            <p><b>How it works:</b> Not a contest: everyone starts with an agreed number of mulligans, or do-overs, to use during the round.</p>
+            <p class="differs"><b>Not finished yet:</b> the app has nowhere to record a mulligan, so it always shows everyone with 1 left. For now, keep count yourselves.</p>
+          </div>
+        </article>
+        <p class="back"><a href="#list">Back to the list</a></p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>Events only</h2>
+        <article class="game" id="teamBestBall">
+          <div>
+            <h3>Team Best Ball</h3>
+            <p class="who">Groups against groups · <span class="flag">⚑ Events only</span></p>
+            <p><b>How it works:</b> Each group is a team. On every hole, the group counts its best score, or its best two or three.</p>
+            <p><b>How many scores count</b> is up to whoever creates the event:</p>
+            <ul>
+              <li><b>Best 1</b> or <b>Best 2</b> on every hole.</li>
+              <li><b>Best 2, 3 on par 3s</b>, on par 4s or on par 5s.</li>
+              <li><b>By par:</b> choose from 1 to 4 scores for each par.</li>
+              <li><b>1-2-3 rotation:</b> one score on the first hole, two on the second, three on the third, then start again.</li>
+            </ul>
+            <p><b>Scoring:</b> The lowest total wins, or the most points if the event uses Stableford points. If a group has fewer players than a hole needs, each missing score counts as par. A score left blank for someone who’s on the card isn’t filled in, and can leave the group without a total. Players in the winning group split its prize evenly.</p>
+            <p><b>In the app:</b> Net to start with. Players use 85% of their handicap, or 75% if only one score counts on every hole.</p>
+          </div>
+        </article>
+        <article class="game" id="bestBallWheeled">
+          <div>
+            <h3>Best Ball Wheeled</h3>
+            <p class="who">Teams of two across the event · <span class="flag">⚑ Events only</span></p>
+            <p><b>How it works:</b> You’re on a team with each other player in your group. A foursome makes six teams, and a threesome makes three. Every team plays against every other team in the event.</p>
+            <p><b>Scoring:</b> On each hole, a team counts the better of its two scores. The event can count both scores on par 3s, par 4s or par 5s. The lowest total wins, and partners split the prize evenly. You can win on more than one team.</p>
+            <p><b>In the app:</b> Net to start with, using 85% of each handicap. Anyone playing alone has no team.</p>
+          </div>
+        </article>
+        <p class="back"><a href="#list">Back to the list</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <nav>
+        <a href="/">Home</a>
+        <a href="/how-it-works">How it works</a>
+        <a href="/games">Game rules</a>
+        <a href="mailto:support@sidecaddie.com">support@sidecaddie.com</a>
+      </nav>
+      <span>© 2026 Side Caddie</span>
+    </div>
+  </footer>
+
+</body>
+</html>

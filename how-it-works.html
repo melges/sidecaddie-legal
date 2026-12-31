@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to use Side Caddie</title>
+  <meta name="description" content="Play a round, run an event or join one: a step-by-step guide to Side Caddie, with pictures.">
+  <meta property="og:title" content="How to use Side Caddie">
+  <meta property="og:description" content="Play a round, run an event or join one: a step-by-step guide to Side Caddie, with pictures.">
+  <meta property="og:image" content="https://sidecaddie.com/icon.png">
+  <meta property="og:url" content="https://sidecaddie.com/how-it-works">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <style>
+    :root {
+      --sky-top: #cfe6f2; --sky-bottom: #f3ede0;
+      --grass-deep: #2b7a3e;   /* behind white text, and for links: dark enough to read */
+      --ink: #1f2d24; --muted: #56665b; --line: #e6e2d6;
+      --orange: #ec6b3e; --yellow: #f6be50; --card: #ffffff; --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; scroll-padding-top: 20px; }
+    body {
+      margin: 0; color: var(--ink); background: #fbfaf6; line-height: 1.55;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    a { color: var(--grass-deep); }
+    a:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+    .hero {
+      background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-bottom) 100%);
+      padding: 20px 0 44px;
+    }
+    .top { display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: center; margin-bottom: 36px; }
+    .top a { font-weight: 600; text-decoration: none; }
+    .top a:hover { text-decoration: underline; }
+    .top .home { display: flex; align-items: center; gap: 10px; color: var(--ink); margin-right: auto; }
+    .top img { width: 36px; height: 36px; border-radius: 9px; }
+    h1 { font-size: clamp(2rem, 5vw, 2.9rem); line-height: 1.12; letter-spacing: -0.02em; margin: 0 0 12px; text-wrap: balance; }
+    .hero p { font-size: 1.12rem; color: #46554b; max-width: 640px; margin: 0; }
+    h2 { font-size: clamp(1.5rem, 3.4vw, 2rem); letter-spacing: -0.01em; line-height: 1.2; margin: 0 0 8px; text-wrap: balance; }
+    footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: .92rem; }
+    footer .wrap { display: flex; flex-wrap: wrap; gap: 12px 28px; justify-content: space-between; }
+    footer nav a { margin-right: 18px; }
+    .jump { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; margin: 26px 0 0; }
+    .jump a { display: block; padding: 9px 16px; border-radius: 999px; background: #fff; font-weight: 600; text-decoration: none; }
+    .jump a:hover { text-decoration: underline; }
+    section { padding: 52px 0; }
+    section + section { border-top: 1px solid var(--line); }
+    .intro { max-width: 640px; margin: 0 0 32px; color: var(--muted); }
+    .button {
+      display: inline-block; background: var(--ink); color: #fff; padding: 13px 26px;
+      border-radius: 999px; font-weight: 600; text-decoration: none;
+    }
+    .plain { max-width: 640px; padding-left: 24px; margin: 0 0 24px; }
+    .plain li { margin: 8px 0; }
+    .steps { list-style: none; padding: 0; margin: 0; counter-reset: step; display: grid; grid-template-columns: repeat(3, 1fr); gap: 44px 32px; }
+    .steps li { counter-increment: step; display: flex; flex-direction: column; }
+    .steps h3 { font-size: 1.12rem; margin: 0 0 6px; }
+    .steps h3::before { content: counter(step) ". "; }
+    .steps.unnumbered h3::before { content: none; }
+    .steps p { margin: 0 0 10px; color: #46554b; }
+    .steps img {
+      display: block; width: 100%; max-width: 280px; height: auto; margin-top: auto;
+      border-radius: 26px; border: 1px solid #d9d6cb; box-shadow: 0 8px 24px rgba(31, 45, 36, .12);
+    }
+    .tip { max-width: 640px; margin: 36px 0 0; padding: 16px 20px; background: #e6f0f2; border-radius: 14px; }
+    dl { max-width: 680px; margin: 0; }
+    dt { font-weight: 700; margin: 0 0 4px; }
+    dd { margin: 0 0 26px; color: #46554b; }
+    @media (max-width: 860px) { .steps { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) {
+      .steps { grid-template-columns: 1fr; }
+      .steps img { margin: 6px auto 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="wrap">
+      <nav class="top" aria-label="Site">
+        <a class="home" href="/"><img src="/icon.png" alt="">Side Caddie</a>
+        <a href="/games">Game rules</a>
+      </nav>
+      <h1>How to use Side Caddie</h1>
+      <p>One phone keeps score for your group. Pick your games, tap in the scores, and Side Caddie works out who’s up.</p>
+      <ul class="jump">
+        <li><a href="#install">Get the app</a></li>
+        <li><a href="#round">Play a round</a></li>
+        <li><a href="#choices">Choices during play</a></li>
+        <li><a href="#event">Run an event</a></li>
+        <li><a href="#join">Join an event</a></li>
+        <li><a href="#questions">Questions</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section id="install">
+      <div class="wrap">
+        <h2>Get the app</h2>
+        <p class="intro">Side Caddie is a free beta for iPhone, with iOS 26.5 or later. It installs through TestFlight, Apple’s app for trying new apps. There’s no account to create.</p>
+        <ol class="plain">
+          <li><a href="https://apps.apple.com/app/testflight/id899247664">Install TestFlight</a> from the App Store.</li>
+          <li><a href="https://testflight.apple.com/join/U7bZMN7m">Open the Side Caddie beta</a> on your iPhone, then accept and install it.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="round">
+      <div class="wrap">
+        <h2>Play a round</h2>
+        <p class="intro">From the first tee to settling up.</p>
+        <ol class="steps">
+          <li>
+            <h3>Find your course</h3>
+            <p>On the home screen, tap <b>Start Round</b>. Search by name, or tap <b>Find courses near me</b>. If yours isn’t listed, tap <b>Create a course manually</b>.</p>
+            <img src="/images/course.webp" width="600" height="1305" loading="lazy" alt="Choose Course screen with a search for Willow and one result, Willow Bend">
+          </li>
+          <li>
+            <h3>Add your group</h3>
+            <p>Type a name and tap Done on the keyboard. A round is one group of up to 5 players. Side Caddie remembers people you’ve played with, so next time just tap their names.</p>
+            <img src="/images/players.webp" width="600" height="1305" loading="lazy" alt="Choose Players screen listing Alice, Bob, Carol and Dave with their handicap indexes">
+          </li>
+          <li>
+            <h3>Set handicaps</h3>
+            <p>Tap the pencil next to a name to enter a Handicap Index and pick a tee. The Course Handicap is worked out for you. For a golfer better than scratch, tap <b>Plus</b>. If your course has no tees, set <b>Manual handicap</b> instead. Not using handicaps? Skip this.</p>
+            <img src="/images/handicap.webp" width="600" height="1305" loading="lazy" alt="Edit Player screen for Alice with a Handicap Index of 6.1 and the Course Handicap below it">
+          </li>
+          <li>
+            <h3>Pick your games</h3>
+            <p>Tap a game to turn it on. You can play several at once. Games that don’t fit your number of players are tucked away at the bottom. New to one? See the <a href="/games">game rules</a>.</p>
+            <img src="/images/games.webp" width="600" height="1305" loading="lazy" alt="Choose Games screen with Stableford and Skins turned on">
+          </li>
+          <li>
+            <h3>Agree on the stakes</h3>
+            <p>Tap the sliders next to a game to set what it’s worth and whether it’s net or gross. Do this before the first score, because stakes lock once you start scoring. Then tap <b>Start Round</b>.</p>
+            <img src="/images/stake.webp" width="600" height="1305" loading="lazy" alt="Skins settings with each skin worth 1 dollar, and switches for net scoring">
+          </li>
+          <li>
+            <h3>Enter scores</h3>
+            <p>Use − and + to set each score. The gray number is par: tap it to give someone par. The big button gives par to everyone who’s left and moves to the next hole. You can also swipe between holes.</p>
+            <img src="/images/score.webp" width="600" height="1305" loading="lazy" alt="Hole 1 with a birdie for Alice, a bogey for Dave, and a button that says Rest at par">
+          </li>
+          <li>
+            <h3>See who’s up</h3>
+            <p>The <b>Leaders</b> tab shows the standings in every game, updated with each score. Tap <b>Hole-by-hole</b> to see how a game got there.</p>
+            <img src="/images/leaders.webp" width="600" height="1305" loading="lazy" alt="Leaderboard with Alice ahead in Stableford and Skins">
+          </li>
+          <li>
+            <h3>Check the card</h3>
+            <p>The <b>Card</b> tab shows the whole scorecard. Tap any score to fix it. Switch between <b>Raw</b> and <b>Net</b> at the top. Net here uses full handicaps, and some games give fewer strokes.</p>
+            <img src="/images/card.webp" width="600" height="1305" loading="lazy" alt="Score Card with four holes filled in, birdies circled and bogeys boxed">
+          </li>
+          <li>
+            <h3>Finish the round</h3>
+            <p>Once everyone has a score on the last hole, tap <b>Finish round</b> to review the card. Then tap <b>Next: Results</b> and <b>Finish &amp; Save</b>. To stop early, tap <b>•••</b> and choose <b>Finish Round</b>. Your round is kept under Past rounds.</p>
+            <img src="/images/finish.webp" width="600" height="1305" loading="lazy" alt="Review Scores screen with a Next: Results button">
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="choices">
+      <div class="wrap">
+        <h2>Choices during play</h2>
+        <p class="intro">Some games need a decision on the course. It shows up on the hole where you make it.</p>
+        <ol class="steps unnumbered">
+          <li>
+            <h3>Press in Nassau</h3>
+            <p>When a side is behind, a button to press appears above the scores. A press is a new bet from that hole to the end of the nine. To have presses start on their own at 2 down, turn that on in the game’s settings.</p>
+            <img src="/images/press.webp" width="600" height="1305" loading="lazy" alt="Hole 3 of a Nassau with Alice 2 up and a button that says Bob presses from this hole">
+          </li>
+          <li>
+            <h3>Pick a partner in Wolf</h3>
+            <p>Each hole shows whose turn it is to be the wolf. After the tee shots, choose their partner, or leave it on <b>Lone wolf</b>. Captain works the same way.</p>
+            <img src="/images/wolf.webp" width="600" height="1305" loading="lazy" alt="Hole 1 with Alice as the wolf and Carol picked as her partner">
+          </li>
+          <li>
+            <h3>Mark what happened for Dots</h3>
+            <p>Games like Dots need more than the score. Under a golfer’s name, tap what happened: in a bunker, first on the green and so on. If you don’t see the choices, tap <b>Details</b> first. You’re only asked for what your games use.</p>
+            <img src="/images/dots.webp" width="600" height="1305" loading="lazy" alt="Hole 4 with First on green marked for Alice">
+          </li>
+          <li>
+            <h3>Set the last three holes in Fives</h3>
+            <p>On 16, 17 and 18, the app names whoever is down the most. They pick a partner and set the bet for that hole.</p>
+            <img src="/images/fives.webp" width="600" height="1305" loading="lazy" alt="Hole 16 of Fives, where Carol picks Alice as her partner for a 1 dollar bet">
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="event">
+      <div class="wrap">
+        <h2>Run an event</h2>
+        <p class="intro">Several groups play the same games on the same course, and each group scores on its own phone. Your phone is the main one: it sends the invite and collects the cards.</p>
+        <ol class="steps">
+          <li>
+            <h3>Create the event</h3>
+            <p>Tap <b>Start Event</b> and choose the course. Give the event a name, set how many groups and players you expect, and pick the games everyone plays.</p>
+            <img src="/images/event-setup.webp" width="600" height="1305" loading="lazy" alt="Event screen named Saturday Skins with 4 groups, 16 players, Stroke Play and Skins">
+          </li>
+          <li>
+            <h3>Set the buy-in</h3>
+            <p>Enter what each player puts in and how much of the pot goes to each game. For games that pay by place, choose how many places. For no buy-in, leave it at $0.</p>
+            <img src="/images/event-money.webp" width="600" height="1305" loading="lazy" alt="Money screen with a 20 dollar buy-in and a 320 dollar pot split between Stroke Play and Skins">
+          </li>
+          <li>
+            <h3>Invite the other groups</h3>
+            <p>Tap <b>Share Invite</b> to text or AirDrop it, or <b>Show QR Code</b>. Send it to one person in each group. Check everything first: once it’s shared, the course, games and buy-in can’t change.</p>
+            <img src="/images/event-invite.webp" width="600" height="1305" loading="lazy" alt="Saturday Skins with Share Invite and Show QR Code buttons and 0 of 4 cards in">
+          </li>
+          <li>
+            <h3>Play your own round</h3>
+            <p>Tap <b>Start Your Round</b> and score your group as usual. You can add side games just for your group. Your card is added for you when you finish.</p>
+          </li>
+          <li>
+            <h3>Collect the cards</h3>
+            <p>As groups finish, they send you their cards. Tap each link and add the card. Tap a card to correct it. No card from a group? Tap <b>Enter a Card by Hand</b>.</p>
+            <img src="/images/event-collect.webp" width="600" height="1305" loading="lazy" alt="Saturday Skins with 2 of 2 cards in">
+          </li>
+          <li>
+            <h3>Finalize and share</h3>
+            <p>Once every card is in, tap <b>Finalize Results</b>. Check the list of missing scores and tap <b>Finalize</b>. Then open the results and tap <b>Share Results</b>. If a group didn’t turn up, lower the number of groups first.</p>
+            <img src="/images/event-results.webp" width="600" height="1305" loading="lazy" alt="Results with payouts of 40 dollars each to Carol and Dave">
+          </li>
+        </ol>
+        <p class="tip"><b>About the money:</b> Side Caddie works out who gets what. It doesn’t collect the buy-ins or pay anyone.</p>
+      </div>
+    </section>
+
+    <section id="join">
+      <div class="wrap">
+        <h2>Join an event</h2>
+        <p class="intro">Got an invite? Only one person in your group needs to do this. If you don’t have Side Caddie yet, <a href="#install">install it first</a>, then open the invite again.</p>
+        <ol class="steps">
+          <li>
+            <h3>Open the invite</h3>
+            <p>Tap the link you were sent, or scan the QR code with your iPhone’s camera. Check the details and tap <b>Join</b>. Do this on one phone in your group.</p>
+            <img src="/images/event-join.webp" width="600" height="1305" loading="lazy" alt="Invite to Saturday Skins showing the course, date, buy-in and games">
+          </li>
+          <li>
+            <h3>Play and keep score</h3>
+            <p>Tap <b>Start Your Round</b> if it isn’t open already, add everyone in your group, and score as usual. The event’s games are already set. Any side games you add stay within your group.</p>
+          </li>
+          <li>
+            <h3>Send your card</h3>
+            <p>When you finish the round, tap <b>Text or AirDrop Card</b>, or show the QR code. Send it to the person who invited you. If you fix a score later, send it again.</p>
+            <img src="/images/event-send.webp" width="600" height="1305" loading="lazy" alt="Send your card screen with buttons to text or AirDrop it or show a QR code">
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="questions">
+      <div class="wrap">
+        <h2>Common questions</h2>
+        <dl>
+          <dt>Does everyone need the app?</dt>
+          <dd>No. One phone keeps score for the whole group. In an event, that’s one phone in each group.</dd>
+          <dt>How do I fix a wrong score?</dt>
+          <dd>During the round, go back to the hole, or tap the score on the <b>Card</b> tab. After you’ve finished, open the round under Past rounds, tap <b>•••</b> and choose <b>Reopen Round</b>. If you joined an event, open the event, tap <b>Fix a Score</b>, finish the round again and send the new card.</dd>
+          <dt>Someone is leaving early. What do I do?</dt>
+          <dd>In an event, tap <b>•••</b> on the Play tab, choose <b>Left Early</b> and tap their name. Their remaining holes stay blank instead of being filled in with par. In a regular round there’s no such button, and the big button gives par to anyone without a score. Use the arrows to change holes instead, and enter scores only for those still playing. After the last hole, tap <b>•••</b> and choose <b>Finish Round</b>.</dd>
+          <dt>The invite or card link won’t open the app.</dt>
+          <dd>Make sure Side Caddie is installed and up to date in TestFlight, then open the link again. If it still opens in a browser, go back to the message, touch and hold the link, and choose the option to open it in Side Caddie. You can also ask for the QR code and scan it with the Camera app.</dd>
+          <dt>A group can’t send its card.</dt>
+          <dd>On the main phone, open the event and tap <b>Enter a Card by Hand</b>. Add the players and type in their scores.</dd>
+          <dt>The main phone can’t collect the cards.</dt>
+          <dd>Someone who joined can take over: open the event, tap <b>•••</b> and choose <b>Collect Cards on This Phone</b>. Every group then sends its card to that phone.</dd>
+          <dt>Can I change games or stakes after we start?</dt>
+          <dd>You can turn games on and off during a round, on the <b>Games</b> tab. Stakes lock once the first score is in, and a game you add after that uses the stake it already has, usually $1.</dd>
+          <dt>Does Side Caddie handle the money?</dt>
+          <dd>No. It works out who owes what, and you settle up yourselves.</dd>
+          <dt>Do I need a signal?</dt>
+          <dd>You need one to search for a course and to text cards. Keeping score works without one, and so do courses you’ve already saved.</dd>
+        </dl>
+        <p>Something else? Email <a href="mailto:support@sidecaddie.com">support@sidecaddie.com</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <nav>
+        <a href="/">Home</a>
+        <a href="/how-it-works">How it works</a>
+        <a href="/games">Game rules</a>
+        <a href="mailto:support@sidecaddie.com">support@sidecaddie.com</a>
+      </nav>
+      <span>© 2026 Side Caddie</span>
+    </div>
+  </footer>
+
+</body>
+</html>
