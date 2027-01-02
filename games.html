@@ -115,10 +115,10 @@
         <div class="shared">
           <div id="net"><h3>Net and gross</h3><p>Gross is the score you made. Net takes off your handicap strokes, which go to the holes the course rates hardest. You can switch a net game to gross, and change how much of each handicap counts, in its settings.</p></div>
           <div id="off-low"><h3>Off the low player</h3><p>The golfer with the lowest handicap gets no strokes, and everyone else gets the difference. If Alice is a 6 and Bob is a 10, Bob gets 4 strokes and Alice gets none.</p></div>
-          <div id="presses"><h3>Presses</h3><p>A press is a new bet for whoever is behind. It starts even on the hole where you call it, runs to the end of that match, and is worth the same as the match. The first bet keeps going. You can turn on automatic presses, which start on the next hole when a side falls 2 down in the match or in a press. No press can start on 18.</p></div>
+          <div id="presses"><h3>Presses</h3><p>A press is a new bet for whoever is behind. It starts even on the hole where you call it, runs to the end of that match, and is worth the same as the match. The first bet keeps going. You can turn on automatic presses, which start on the next hole when a side falls 2 down in the match or in a press. No press can start on the last hole.</p></div>
           <div id="stakes"><h3>Stakes</h3><p>Set stakes before the first score, because they lock after that. Games with no stake keep points, and you decide what they’re worth. Side Caddie does the math but doesn’t handle money. In an event, winners are paid from the shared pot instead.</p></div>
           <div id="order"><h3>Hole order</h3><p>Games always follow the card from hole 1 to 18, even if you tee off on 10. That matters in games where something carries over or changes hands, such as Skins, Rabbit and Snake.</p></div>
-          <div id="nine"><h3>Nine-hole courses</h3><p>Some games are built for 18. On nine holes, both Nassau games pay the same result twice, as the front and the overall. Sixes ends with a three-hole match, and Fives never reaches its last three holes.</p></div>
+          <div id="nine"><h3>Nine-hole courses</h3><p>Some games are built for 18. On a nine-hole course, both Nassau games are one bet. Sixes changes partners every three holes. Fives changes partners every two holes, then picks teams on 7, 8 and 9.</p></div>
         </div>
       </div>
     </section>
@@ -305,7 +305,7 @@
             <p class="who">2 to 5 players</p>
             <p><b>How it works:</b> Three-putt and you hold the snake, until someone else three-putts.</p>
             <p><b>Scoring:</b> Whoever holds it after the last hole pays the stake. How you share that out is up to your group.</p>
-            <p>If two golfers three-putt on the same hole, the app gives the snake to the one listed later, whoever putted out last.</p>
+            <p>If more than one golfer three-putts on the same hole, the last to putt out takes the snake. The app asks who that was. Until you choose, it goes to the one listed last.</p>
             <p><b>In the app:</b> Enter each golfer’s putts on every hole.</p>
           </div>
         </article>
@@ -360,9 +360,9 @@
               <li><b>Bango:</b> closest to the pin once everyone is on the green.</li>
               <li><b>Bongo:</b> first in the hole.</li>
             </ul>
-            <p><b>Scoring:</b> You settle up with each other golfer. The one with fewer points pays the difference times the stake. The stake starts at $1. To play just for points, ignore the dollar amounts.</p>
+            <p><b>Scoring:</b> You settle up with each other golfer. The one with fewer points pays the difference times the stake. The stake starts at $1. To play just for points, set it to $0.</p>
             <p class="example"><b>Example:</b> At $1 a point, Alice has 5, Bob 3 and Carol 1. Alice is up $6, Bob is even and Carol is down $6.</p>
-            <p><b>In the app:</b> On each hole, tap who got each one. Handicaps aren’t used.</p>
+            <p><b>In the app:</b> On each hole, tap who got each one. Only one golfer can have each, so tapping someone else moves it. Handicaps aren’t used.</p>
           </div>
         </article>
         <article class="game" id="onePuttPoker">
@@ -370,7 +370,7 @@
             <h3>One-Putt Poker</h3>
             <p class="who">2 to 5 players · <span class="flag">⚑ Can be an event game</span></p>
             <p><b>How it works:</b> Collect a card each time you one-putt. The most cards wins.</p>
-            <p><b>Scoring:</b> Everyone puts the stake into a pot, and the most one-putts takes it all. A tie splits it. The stake starts at $1. To play just for points, ignore the dollar amounts.</p>
+            <p><b>Scoring:</b> Everyone puts the stake into a pot, and the most one-putts takes it all. A tie splits it. The stake starts at $1. To play just for points, set it to $0.</p>
             <p class="example"><b>Example:</b> Four players put in $5 each. Alice has the most one-putts, so she takes the $20 and is up $15.</p>
             <p class="differs"><b>Different from the usual game:</b> in many groups, the cards are real ones and the best poker hand wins. Side Caddie counts the cards, so for poker hands, bring a deck.</p>
             <p><b>In the app:</b> Enter each golfer’s putts on every hole.</p>
@@ -381,7 +381,7 @@
             <h3>Lagging</h3>
             <p class="who">2 to 5 players</p>
             <p><b>How it works:</b> Win a point, called a lag, for having the fewest putts on a hole. If the fewest is tied, nobody gets it.</p>
-            <p><b>Scoring:</b> You settle up with each other golfer. The one with fewer lags pays the difference times the stake. The stake starts at $1. To play just for points, ignore the dollar amounts.</p>
+            <p><b>Scoring:</b> You settle up with each other golfer. The one with fewer lags pays the difference times the stake. The stake starts at $1. To play just for points, set it to $0.</p>
             <p><b>In the app:</b> Enter each golfer’s putts on every hole. For a chip-in, tap + and then − to record 0.</p>
           </div>
         </article>
@@ -390,7 +390,7 @@
             <h3>Same Ball</h3>
             <p class="who">2 to 5 players</p>
             <p><b>How it works:</b> Finish the round with the ball you started with.</p>
-            <p><b>Scoring:</b> Everyone who kept their ball collects the stake from each player who didn’t. The stake starts at $1. To play just for points, ignore the dollar amounts.</p>
+            <p><b>Scoring:</b> Everyone who kept their ball collects the stake from each player who didn’t. The stake starts at $1. To play just for points, set it to $0.</p>
             <p class="example"><b>Example:</b> Four players at $5. Alice and Bob kept their balls. Each collects $5 from Carol and $5 from Dave, so they’re up $10 each.</p>
             <p><b>In the app:</b> At the end, mark who kept their ball from the <b>Leaders</b> tab.</p>
           </div>
@@ -400,7 +400,7 @@
             <h3>Portuguese Caddy</h3>
             <p class="who">1 to 5 players</p>
             <p><b>How it works:</b> Not a contest: everyone starts with an agreed number of mulligans, or do-overs, to use during the round.</p>
-            <p class="differs"><b>Not finished yet:</b> the app has nowhere to record a mulligan, so it always shows everyone with 1 left. For now, keep count yourselves.</p>
+            <p><b>In the app:</b> Set how many each golfer gets in the game’s settings. It starts at 1. Count them on each hole, under the scores. The <b>Leaders</b> tab shows who has how many left.</p>
           </div>
         </article>
         <p class="back"><a href="#list">Back to the list</a></p>
